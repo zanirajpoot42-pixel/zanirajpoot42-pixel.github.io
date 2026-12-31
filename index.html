@@ -1,23 +1,64 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>My Page</title>
+  <title>Zain Ali Sajjad | Web Developer</title>
   <style>
-    body { background-color: lightyellow; }
-    h1 { color: green; text-align: center; }
-    h2 { color: blue; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, sans-serif; background: #f5f7fb; color: #16213a; line-height: 1.6; }
+    header { background: #14235c; color: #fff; padding: 56px 22px 44px; }
+    .wrap { max-width: 680px; margin: auto; }
+    h1 { font-size: 2.6rem; line-height: 1.15; }
+    header p { margin: 12px 0 24px; color: #cdd6ff; }
+    .btn { display: inline-block; background: #ffc93c; color: #16213a; padding: 12px 20px; border-radius: 8px; text-decoration: none; font-weight: bold; }
+    section { padding: 34px 22px 0; }
+    h2 { font-size: 1.4rem; border-bottom: 3px solid #ffc93c; display: inline-block; margin-bottom: 14px; }
+    ul { padding-left: 20px; }
+    .project { background: #fff; border: 1px solid #dde3f0; border-radius: 10px; padding: 18px; }
+    a { color: #2447c6; }
+    footer { padding: 40px 22px; font-size: .9rem; text-align: center; }
   </style>
 </head>
 <body>
-  <h1>Hello!</h1>
-  <p>I am learning web development.</p>
-  <h2>My Hobbies</h2>
-  <ul>
-    <li>Cricket</li>
-    <li>Reading</li>
-  </ul>
-  <button onclick="alert('Happy New Year!')">Click me</button>
+  <header>
+    <div class="wrap">
+      <h1>Zain Ali Sajjad</h1>
+      <p>Junior web developer. I build clean, mobile-friendly websites.</p>
+      <a class="btn" href="#contact">Contact me</a>
+    </div>
+  </header>
+
+  <section class="wrap">
+    <h2>About me</h2>
+    <p>I enjoy turning ideas into clean, mobile-friendly websites, and I improve my skills with every project.</p>
+  </section>
+
+  <section class="wrap">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML: page structure</li>
+      <li>CSS: colors and layout</li>
+      <li>JavaScript: basics</li>
+      <li>GitHub Pages: putting websites online</li>
+    </ul>
+  </section>
+
+  <section class="wrap">
+    <h2>My work</h2>
+    <div class="project">
+      <strong>This portfolio website</strong>
+      <p>A one-page site made with HTML and CSS, hosted on GitHub Pages.</p>
+    </div>
+  </section>
+
+  <section class="wrap" id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:zanirajpoot42@gmail.com">zanirajpoot42@gmail.com</a></p>
+    <p>Mobile: <a href="tel:+923084292970">0308 4292970</a></p>
+    <p>GitHub: <a href="https://github.com/zanirajpoot42-pixel">zanirajpoot42-pixel</a></p>
+  </section>
+
+  <footer>Made by Zain Ali Sajjad</footer>
 </body>
 </html>
